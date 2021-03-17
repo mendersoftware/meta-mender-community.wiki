@@ -28,7 +28,7 @@ If the Community maintainer confirms a PR is of good quality, we default to merg
 | meta-mender-clearfog        |     None      |
 | meta-mender-coral           |     None      |
 | meta-mender-intel           |     None      |
-| meta-mender-nxp             |     None      |
+| meta-mender-nxp             |     texier.pj2@gmail.com      |
 | meta-mender-odroid          |     None      |
 | meta-mender-qemu            |     None      |
 | meta-mender-raspberrypi     |     None      |
