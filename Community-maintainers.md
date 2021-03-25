@@ -23,12 +23,12 @@ If the Community maintainer confirms a PR is of good quality, we default to merg
 
 | Meta layer                  |   Maintainer  |
 |-----------------------------|:-------------:|
-| meta-mender-atmel           |     texier.pj2@gmail.com      |
+| meta-mender-atmel           |     texierp      |
 | meta-mender-beaglebone      |     None      |
 | meta-mender-clearfog        |     None      |
 | meta-mender-coral           |     None      |
 | meta-mender-intel           |     None      |
-| meta-mender-nxp             |     texier.pj2@gmail.com      |
+| meta-mender-nxp             |     texierp     |
 | meta-mender-odroid          |     None      |
 | meta-mender-qemu            |     None      |
 | meta-mender-raspberrypi     |     None      |
