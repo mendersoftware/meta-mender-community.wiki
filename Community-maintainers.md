@@ -21,7 +21,7 @@ If the Community maintainer confirms a PR is of good quality, we default to merg
 ## List of maintainers
 
 
-| Meta layer                  |   Maintainer  |
+| Meta layer                  |   Maintainer (Github username)  |
 |-----------------------------|:-------------:|
 | meta-mender-atmel           |     texierp      |
 | meta-mender-beaglebone      |     None      |
