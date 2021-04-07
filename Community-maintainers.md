@@ -33,7 +33,7 @@ If the Community maintainer confirms a PR is of good quality, we default to merg
 | meta-mender-qemu            |     None      |
 | meta-mender-raspberrypi     |     None      |
 | meta-mender-rockchip        |     None      |
-| meta-mender-sunxi           |     None      |
+| meta-mender-sunxi           |     nandra      |
 | meta-mender-tegra           |     dwalkes      |
 | meta-mender-toradex-nxp     |     None      |
 | meta-mender-up              |     None      |
