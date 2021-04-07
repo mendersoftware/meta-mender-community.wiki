@@ -21,23 +21,24 @@ If the Community maintainer confirms a PR is of good quality, we default to merg
 ## List of maintainers
 
 
-| Meta layer                  |   Maintainer (Github username)  |
-|-----------------------------|:-------------:|
-| meta-mender-atmel           |     texierp      |
-| meta-mender-beaglebone      |     None      |
-| meta-mender-clearfog        |     None      |
-| meta-mender-coral           |     None      |
-| meta-mender-intel           |     None      |
-| meta-mender-nxp             |     texierp     |
-| meta-mender-odroid          |     None      |
-| meta-mender-qemu            |     None      |
-| meta-mender-raspberrypi     |     None      |
-| meta-mender-rockchip        |     None      |
-| meta-mender-sunxi           |     nandra      |
-| meta-mender-tegra           |     dwalkes      |
-| meta-mender-toradex-nxp     |     None      |
-| meta-mender-up              |     None      |
-| meta-mender-update-modules  |     None      |
-| meta-mender-variscite       |     None      |
+| Meta layer                  |   Maintainer (github)                                 |  Maintainer (email)         |
+|-----------------------------|:-----------------------------------------------------:|:---------------------------:|
+| meta-mender-atmel           |     [texierp](https://github.com/texierp)             |                             |
+| meta-mender-beaglebone      |     None                                              |                             |
+| meta-mender-clearfog        |     None                                              |                             |
+| meta-mender-coral           |     None                                              |                             |
+| meta-mender-intel           |     None                                              |                             |
+| meta-mender-nxp             |     [texierp](https://github.com/texierp)             |                             |
+| meta-mender-odroid          |     None                                              |                             |
+| meta-mender-qemu            |     None                                              |                             |
+| meta-mender-raspberrypi     |     None                                              |                             |
+| meta-mender-rockchip        |     None                                              |                             |
+| meta-mender-sunxi           |     [nandra](https://github.com/nandra/)              |                             |
+| meta-mender-tegra           |     [dwalkes](https://github.com/dwalkes)             |                             |
+| meta-mender-toradex-nxp     |     [drewmoseley](https://github.com/drewmoseley)     |   drew.moseley@toradex.com  |
+| meta-mender-up              |     None                                              |                             |
+| meta-mender-update-modules  |     None                                              |                             |
+| meta-mender-variscite       |     None                                              |                             |
+
 
 
