@@ -26,7 +26,7 @@ If the Community maintainer confirms a PR is of good quality, we default to merg
 | meta-mender-atmel           |     [texierp](https://github.com/texierp)             |                             |
 | meta-mender-beaglebone      |     None                                              |                             |
 | meta-mender-clearfog        |     None                                              |                             |
-| meta-mender-coral           |     None                                              |                             |
+| meta-mender-coral           |     [rschwarz-sotec](https://github.com/rschwarz-sotec) |   r.schwarz@sotec.eu      |
 | meta-mender-intel           |     None                                              |                             |
 | meta-mender-nxp             |     [texierp](https://github.com/texierp)             |                             |
 | meta-mender-odroid          |     None                                              |                             |
