@@ -39,7 +39,7 @@ If the Community maintainer confirms a PR is of good quality, we default to merg
 | meta-mender-up              |     None                                              |                             |
 | meta-mender-update-modules  |     None                                              |                             |
 | meta-mender-variscite       |     None                                              |                             |
-|  meta-mender-tn-imx-bsp     |     None                                              | john.weber@technexion.com richard.hu@technexion.com |
+|  meta-mender-tn-imx-bsp     |     [johnweber](https://github.com/johnweber) [richard-hu](https://github.com/richard-hu)                                              | john.weber@technexion.com richard.hu@technexion.com |
 
 
 
