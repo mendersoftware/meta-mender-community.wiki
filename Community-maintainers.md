@@ -33,8 +33,8 @@ If the Community maintainer confirms a PR is of good quality, we default to merg
 | meta-mender-qemu            |    [mirzak](https://github.com/mirzak)                                              |    mirza.krak@northern.tech                         |
 | meta-mender-raspberrypi     |    [mirzak](https://github.com/mirzak)   <br /> [drewmoseley](https://github.com/drewmoseley)                                              |   mirza.krak@northern.tech    <br /> drew.moseley@northern.tech                          |
 | meta-mender-rockchip        |     None                                              |                             |
-| meta-mender-sunxi           |     [nandra](https://github.com/nandra/)              |                             |
-| meta-mender-tegra           |     [dwalkes](https://github.com/dwalkes)             |                             |
+| meta-mender-sunxi           |     [mirzak](https://github.com/mirzak)     <br /> [nandra](https://github.com/nandra)              |       mirza.krak@northern.tech <br /> marek.belisko@gmail.com                      |
+| meta-mender-tegra           |     [dwalkes](https://github.com/dwalkes)             |   danwalkes@trellis-logic.com                          |
 | meta-mender-toradex-nxp     |     [drewmoseley](https://github.com/drewmoseley)     |   drew.moseley@toradex.com  |
 | meta-mender-up              |     None                                              |                             |
 | meta-mender-update-modules  |     None                                              |                             |
