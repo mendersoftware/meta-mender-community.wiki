@@ -35,7 +35,7 @@ If the Community maintainer confirms a PR is of good quality, we default to merg
 | meta-mender-rockchip        |     None                                              |                             |
 | meta-mender-sunxi           |     [mirzak](https://github.com/mirzak)     <br /> [nandra](https://github.com/nandra)              |       mirza.krak@northern.tech <br /> marek.belisko@gmail.com                      |
 | meta-mender-tegra           |     [dwalkes](https://github.com/dwalkes)             |   danwalkes@trellis-logic.com                          |
-| meta-mender-toradex-nxp     |     [drewmoseley](https://github.com/drewmoseley)     |   drew.moseley@toradex.com  |
+| meta-mender-toradex-nxp     |     [drewmoseley](https://github.com/drewmoseley) <br /> [mirzak](https://github.com/mirzak) <br /> Ricardo Sanchez <br /> Adrian Antonana   |   drew.moseley@toradex.com <br /> mirza.krak@northern.tech <br /> ricardo.sanchez@aerin.es <br /> adrian.antonana@plating.de |
 | meta-mender-up              |     None                                              |                             |
 | meta-mender-update-modules  |     None                                              |                             |
 | meta-mender-variscite       |     None                                              |                             |
