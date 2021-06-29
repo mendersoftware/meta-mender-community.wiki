@@ -29,9 +29,9 @@ If the Community maintainer confirms a PR is of good quality, we default to merg
 | meta-mender-coral           |     [rschwarz-sotec](https://github.com/rschwarz-sotec) <br /> [mirzak](https://github.com/mirzak) |   r.schwarz@sotec.eu <br /> mirza.krak@northern.tech      |
 | meta-mender-intel           |     [mirzak](https://github.com/mirzak)   <br /> [drewmoseley](https://github.com/drewmoseley)                                           |  mirza.krak@northern.tech    <br /> drew.moseley@northern.tech                       |
 | meta-mender-nxp             |     [texierp](https://github.com/texierp)     <br /> [jorisoffouga](https://github.com/jorisoffouga)              |   texier.pj2@gmail.com <br /> offougajoris@gmail.com                            |
-| meta-mender-odroid          |     None                                              |                             |
-| meta-mender-qemu            |     None                                              |                             |
-| meta-mender-raspberrypi     |     None                                              |                             |
+| meta-mender-odroid          |    [mirzak](https://github.com/mirzak)                                              |        mirza.krak@northern.tech                     |
+| meta-mender-qemu            |    [mirzak](https://github.com/mirzak)                                              |    mirza.krak@northern.tech                         |
+| meta-mender-raspberrypi     |    [mirzak](https://github.com/mirzak)   <br /> [drewmoseley](https://github.com/drewmoseley)                                              |   mirza.krak@northern.tech    <br /> drew.moseley@northern.tech                          |
 | meta-mender-rockchip        |     None                                              |                             |
 | meta-mender-sunxi           |     [nandra](https://github.com/nandra/)              |                             |
 | meta-mender-tegra           |     [dwalkes](https://github.com/dwalkes)             |                             |
