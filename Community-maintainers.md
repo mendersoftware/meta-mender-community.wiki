@@ -23,7 +23,7 @@ If the Community maintainer confirms a PR is of good quality, we default to merg
 
 | Meta layer                  |   Maintainer (github)                                 |  Maintainer (email)         |
 |-----------------------------|:-----------------------------------------------------:|:---------------------------:|
-| meta-mender-atmel           |     [texierp](https://github.com/texierp)             |                             |
+| meta-mender-atmel           |     [texierp](https://github.com/texierp)     <br /> [jorisoffouga](https://github.com/jorisoffouga)        |       texier.pj2@gmail.com <br /> offougajoris@gmail.com                      |
 | meta-mender-beaglebone      |     None                                              |                             |
 | meta-mender-clearfog        |     None                                              |                             |
 | meta-mender-coral           |     [rschwarz-sotec](https://github.com/rschwarz-sotec) |   r.schwarz@sotec.eu      |
