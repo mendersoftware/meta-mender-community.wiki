@@ -27,7 +27,7 @@ If the Community maintainer confirms a PR is of good quality, we default to merg
 | meta-mender-beaglebone      |     [mirzak](https://github.com/mirzak)     <br /> [nandra](https://github.com/nandra)                                                     |              mirza.krak@northern.tech <br /> marek.belisko@gmail.com               |
 | meta-mender-clearfog        |     None                                              |                             |
 | meta-mender-coral           |     [rschwarz-sotec](https://github.com/rschwarz-sotec) <br /> [mirzak](https://github.com/mirzak) |   r.schwarz@sotec.eu <br /> mirza.krak@northern.tech      |
-| meta-mender-intel           |     None                                              |                             |
+| meta-mender-intel           |     [mirzak](https://github.com/mirzak)   <br /> [drewmoseley](https://github.com/drewmoseley)                                           |  mirza.krak@northern.tech    <br /> drew.moseley@northern.tech                       |
 | meta-mender-nxp             |     [texierp](https://github.com/texierp)             |                             |
 | meta-mender-odroid          |     None                                              |                             |
 | meta-mender-qemu            |     None                                              |                             |
