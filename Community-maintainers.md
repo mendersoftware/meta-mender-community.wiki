@@ -23,19 +23,19 @@ If the Community maintainer confirms a PR is of good quality, we default to merg
 
 | Meta layer                  |   Maintainer (github)                                 |  Maintainer (email)         |
 |-----------------------------|:-----------------------------------------------------:|:---------------------------:|
-| meta-mender-atmel           |     [texierp](https://github.com/texierp)             |       texier.pj2@gmail.com                       |
-| meta-mender-beaglebone      |     [mirzak](https://github.com/mirzak)     <br /> [nandra](https://github.com/nandra)                                                     |              mirza.krak@northern.tech <br /> marek.belisko@gmail.com               |
+| meta-mender-atmel           |     [texierp](https://github.com/texierp)             |                             |
+| meta-mender-beaglebone      |     None                                              |                             |
 | meta-mender-clearfog        |     None                                              |                             |
-| meta-mender-coral           |     [rschwarz-sotec](https://github.com/rschwarz-sotec) <br /> [mirzak](https://github.com/mirzak) |   r.schwarz@sotec.eu <br /> mirza.krak@northern.tech      |
-| meta-mender-intel           |     [mirzak](https://github.com/mirzak)   <br /> [drewmoseley](https://github.com/drewmoseley)                                           |  mirza.krak@northern.tech    <br /> drew.moseley@northern.tech                       |
-| meta-mender-nxp             |     [texierp](https://github.com/texierp)     <br /> [jorisoffouga](https://github.com/jorisoffouga)              |   texier.pj2@gmail.com <br /> offougajoris@gmail.com                            |
-| meta-mender-odroid          |    [mirzak](https://github.com/mirzak)                                              |        mirza.krak@northern.tech                     |
-| meta-mender-qemu            |    [mirzak](https://github.com/mirzak)                                              |    mirza.krak@northern.tech                         |
-| meta-mender-raspberrypi     |    [mirzak](https://github.com/mirzak)   <br /> [drewmoseley](https://github.com/drewmoseley)                                              |   mirza.krak@northern.tech    <br /> drew.moseley@northern.tech                          |
+| meta-mender-coral           |    [rschwarz-sotec](https://github.com/rschwarz-sotec)|   r.schwarz@sotec.eu        |
+| meta-mender-intel           |     None                                              |                             |
+| meta-mender-nxp             |     [texierp](https://github.com/texierp)             |                             |
+| meta-mender-odroid          |                                                       |                             |
+| meta-mender-qemu            |     None                                              |                             |
+| meta-mender-raspberrypi     |     None                                              |                             |
 | meta-mender-rockchip        |     None                                              |                             |
-| meta-mender-sunxi           |     [mirzak](https://github.com/mirzak)     <br /> [nandra](https://github.com/nandra)              |       mirza.krak@northern.tech <br /> marek.belisko@gmail.com                      |
-| meta-mender-tegra           |     [dwalkes](https://github.com/dwalkes)             |   danwalkes@trellis-logic.com                          |
-| meta-mender-toradex-nxp     |     [drewmoseley](https://github.com/drewmoseley) <br /> [mirzak](https://github.com/mirzak) <br /> Ricardo Sanchez <br /> Adrian Antonana   |   drew.moseley@toradex.com <br /> mirza.krak@northern.tech <br /> ricardo.sanchez@aerin.es <br /> adrian.antonana@plating.de |
+| meta-mender-sunxi           |    [nandra](https://github.com/nandra)                |                             |
+| meta-mender-tegra           |     [dwalkes](https://github.com/dwalkes)             |                             |
+| meta-mender-toradex-nxp     |     [drewmoseley](https://github.com/drewmoseley)     |   drew.moseley@toradex.com  |
 | meta-mender-up              |     None                                              |                             |
 | meta-mender-update-modules  |     None                                              |                             |
 | meta-mender-variscite       |     None                                              |                             |
