@@ -23,6 +23,7 @@ If the Community maintainer confirms a PR is of good quality, we default to merg
 
 | Meta layer                  |   Maintainer (github)                                 |  Maintainer (email)         |
 |-----------------------------|:-----------------------------------------------------:|:---------------------------:|
+| meta-mender-amlogic         |     [superna9999](https://github.com/superna9999)     |                             |
 | meta-mender-atmel           |     [texierp](https://github.com/texierp)             |                             |
 | meta-mender-beaglebone      |     None                                              |                             |
 | meta-mender-clearfog        |     None                                              |                             |
